@@ -14,8 +14,8 @@
     zen-browser.inputs.nixpkgs.follows = "nixpkgs";
     noctalia.url = "github:noctalia-dev/noctalia";
     noctalia.inputs.nixpkgs.follows = "nixpkgs"; # this line is optional, prevents downloading two versions of nixpkgs but disables cache
-    artcraft.url = "path:/home/nixandrew/Applications/Storycraft";
-    artcraft.inputs.nixpkgs.follows = "nixpkgs";
+   # artcraft.url = "path:/home/nixandrew/Applications/Storycraft";
+   # artcraft.inputs.nixpkgs.follows = "nixpkgs";
   };
 
   outputs = inputs@{ nixpkgs, home-manager, sops-nix, pia, noctalia, artcraft, ... }:
@@ -29,9 +29,9 @@
           "olm-3.2.16"
         ];
       };
-      overlays = [
-        artcraft.overlays.default
-      ];
+    #  overlays = [
+    #    artcraft.overlays.default
+    #  ];
     };
   in
   {
