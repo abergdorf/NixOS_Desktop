@@ -12,7 +12,7 @@
     #dependencies
     fd
     ripgrep
-    semgrep
+    #semgrep
     cmake
     gcc
     llvm
