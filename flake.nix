@@ -18,7 +18,7 @@
    # artcraft.inputs.nixpkgs.follows = "nixpkgs";
   };
 
-  outputs = inputs@{ nixpkgs, home-manager, sops-nix, pia, noctalia, artcraft, ... }:
+  outputs = inputs@{ nixpkgs, home-manager, sops-nix, pia, noctalia, ... }:
   let
     pkgs = import nixpkgs {
       system = "x86_64-linux";
