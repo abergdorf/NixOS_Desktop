@@ -230,6 +230,7 @@ This is an attempt to put my nix files in this org-mode file
     resilio-sync
     tauon
 
+
     floorp-bin
 
     #video plugins
@@ -723,6 +724,8 @@ environment.systemPackages = with pkgs; [
 services.emacs = {
   enable = true;
 };
+
+programs.steam.enable = true;
 
 #plex
   services.plex = {

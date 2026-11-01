@@ -334,6 +334,8 @@ services.emacs = {
   enable = true;
 };
 
+programs.steam.enable = true;
+
 #plex
   services.plex = {
    enable = true;

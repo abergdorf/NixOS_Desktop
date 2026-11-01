@@ -71,6 +71,7 @@
     resilio-sync
     tauon
 
+
     floorp-bin
 
     #video plugins
