@@ -350,17 +350,17 @@ programs.steam.enable = true;
     acceptTerms = true;
     defaults = {
       email = "abergy@gmail.com";
-      dnsProvider = "porkbun";
-      environmentFile = "/var/lib/acme/porkbun-secret.env";
+      dnsProvider = "cloudflare";
+      environmentFile = "/var/lib/acme/cloudflare-creds.env";
   };
     certs."cellochem.vip" = {
-      dnsProvider = "porkbun";
-      environmentFile = "/var/lib/acme/porkbun-secret.env";
+      dnsProvider = "cloudflare";
+      environmentFile = "/var/lib/acme/cloudflare-creds.env";
       extraLegoRunFlags = [ "--ari-disable" ];
     };
     certs."matrix.cellochem.vip" = {
-      dnsProvider = "porkbun";
-      environmentFile = "/var/lib/acme/porkbun-secret.env";
+      dnsProvider = "cloudflare";
+      environmentFile = "/var/lib/acme/cloudflare-creds.env";
       extraLegoRunFlags = [ "--ari-disable" ];
     };
 };
