@@ -356,10 +356,12 @@ programs.steam.enable = true;
     certs."cellochem.vip" = {
       dnsProvider = "porkbun";
       environmentFile = "/var/lib/acme/porkbun-secret.env";
+      extraLegoRunFlags = [ "--ari-disable" ];
     };
     certs."matrix.cellochem.vip" = {
       dnsProvider = "porkbun";
       environmentFile = "/var/lib/acme/porkbun-secret.env";
+      extraLegoRunFlags = [ "--ari-disable" ];
     };
 };
 
