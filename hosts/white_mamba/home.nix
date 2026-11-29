@@ -84,8 +84,10 @@
     protonup-qt
     onlyoffice-desktopeditors
     photocraft
-    filmcraft
-    soundcraft
+   # filmcraft
+   # soundcraft
+    lilypond
+    frescobaldi
 
     floorp-bin
 
