@@ -40,6 +40,7 @@
     adwaita-fonts
     nerd-fonts.fira-code
     nerdfix
+    timidity
 
 
     #social

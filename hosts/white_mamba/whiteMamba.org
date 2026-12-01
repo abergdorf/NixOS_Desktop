@@ -45,7 +45,7 @@ file:configuration.nix
 For my whiteMamba desktop
 ** Startup and imports
 #+begin_src nix :tangle configuration.nix
-{ config, pkgs, ... }:
+{ config, pkgs, inputs, ... }:
 
 #org-mode tangled haha
 {
@@ -461,6 +461,7 @@ Putting stuff in userspace
     adwaita-fonts
     nerd-fonts.fira-code
     nerdfix
+    timidity
 
 
     #social
