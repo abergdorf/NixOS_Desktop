@@ -162,6 +162,8 @@ hardware.amdgpu.overdrive.enable = true;
     corectrl
     linuxPackages.it87
 
+   inputs.zen-browser.packages."${pkgs.stdenv.hostPlatform.system}".default # beta
+
 
   ];
 

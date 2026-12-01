@@ -4,17 +4,6 @@
   home.username = "nixandrew";
   home.homeDirectory = "/home/nixandrew";
 
-imports = [
-    inputs.zen-browser.homeModules.beta
-    # or inputs.zen-browser.homeModules.twilight
-    # or inputs.zen-browser.homeModules.twilight-official
-  ];
-
-  programs.zen-browser = {
-    enable = true;
-    setAsDefaultBrowser = true;
-  };
-
   home.packages = with pkgs; [
 
     #dependencies
@@ -83,7 +72,6 @@ imports = [
     thunar
     kdePackages.dolphin
     btop
-    inputs.zen-browser.packages."${pkgs.stdenv.hostPlatform.system}".default # beta
 
 
 
