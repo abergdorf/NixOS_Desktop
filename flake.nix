@@ -10,15 +10,21 @@
     sops-nix.inputs.nixpkgs.follows = "nixpkgs";
     pia.url = "github:Fuwn/pia.nix";
     pia.inputs.nixpkgs.follows = "nixpkgs";
-    zen-browser.url = "github:abergdorf/zen-browser-flake";
-    zen-browser.inputs.nixpkgs.follows = "nixpkgs";
+    zen-browser = {
+      url = "github:0xc000022070/zen-browser-flake";
+      inputs = {
+        # IMPORTANT: To ensure compatibility with the latest Firefox version, use nixpkgs-unstable.
+        nixpkgs.follows = "nixpkgs";
+        home-manager.follows = "home-manager";
+      };
+    };
     noctalia.url = "github:noctalia-dev/noctalia";
     noctalia.inputs.nixpkgs.follows = "nixpkgs"; # this line is optional, prevents downloading two versions of nixpkgs but disables cache
    # artcraft.url = "path:/home/nixandrew/Applications/Storycraft";
    # artcraft.inputs.nixpkgs.follows = "nixpkgs";
   };
 
-  outputs = inputs@{ nixpkgs, home-manager, sops-nix, pia, noctalia, ... }:
+  outputs = inputs@{ nixpkgs, home-manager, sops-nix, pia, noctalia, zen-browser, ... }:
   let
     pkgs = import nixpkgs {
       system = "x86_64-linux";

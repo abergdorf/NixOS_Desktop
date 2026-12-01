@@ -72,6 +72,7 @@
     thunar
     kdePackages.dolphin
     btop
+    inputs.zen-browser.packages."${pkgs.stdenv.hostPlatform.system}".default # beta
 
 
 
