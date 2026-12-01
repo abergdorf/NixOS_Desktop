@@ -33,43 +33,6 @@
         "type": "github"
       }
     },
-    "artcraft": {
-      "inputs": {
-        "filmcraft-src": "filmcraft-src",
-        "flake-utils": "flake-utils",
-        "nixpkgs": [
-          "nixpkgs"
-        ],
-        "photocraft-src": "photocraft-src",
-        "soundcraft-src": "soundcraft-src"
-      },
-      "locked": {
-        "lastModified": 1795937161,
-        "narHash": "sha256-VYZCCGWu9Fokh0I4GC2mZyu62Z/EOJixSTIXngHFHFc=",
-        "path": "/home/nixandrew/Applications/Storycraft",
-        "type": "path"
-      },
-      "original": {
-        "path": "/home/nixandrew/Applications/Storycraft",
-        "type": "path"
-      }
-    },
-    "filmcraft-src": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795923722,
-        "narHash": "sha256-dxT6NQ1ENG1ljBFaKldaL5hN6ns5wsJ12l4AbPhW0dU=",
-        "owner": "storytold",
-        "repo": "filmcraft",
-        "rev": "99073f6e407140f9da3850a7d376de7d44d14a18",
-        "type": "github"
-      },
-      "original": {
-        "owner": "storytold",
-        "repo": "filmcraft",
-        "type": "github"
-      }
-    },
     "flake-compat": {
       "flake": false,
       "locked": {
@@ -88,25 +51,7 @@
     },
     "flake-utils": {
       "inputs": {
-        "systems": "systems"
-      },
-      "locked": {
-        "lastModified": 1794427683,
-        "narHash": "sha256-o7ey9gEilsxaifqJWnBDlYSKbNWYQYtKwDyXeZU2kaU=",
-        "owner": "numtide",
-        "repo": "flake-utils",
-        "rev": "cd489559845d81f673a12885576016c65cbe9363",
-        "type": "github"
-      },
-      "original": {
-        "owner": "numtide",
-        "repo": "flake-utils",
-        "type": "github"
-      }
-    },
-    "flake-utils_2": {
-      "inputs": {
-        "systems": "systems_3"
+        "systems": "systems_2"
       },
       "locked": {
         "lastModified": 1726560853,
@@ -129,11 +74,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795827905,
-        "narHash": "sha256-Udjs2j0EkvK+qGXKHRIQwXWRgzNBIl4oXSUktuOzbmQ=",
+        "lastModified": 1796066311,
+        "narHash": "sha256-eJpMNE/0ncEv/deNrr8wxhF4E/LZqHeDFDOkumUoR8c=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "5f5abf5eb8de62d954232f3797b5bf4505656b91",
+        "rev": "84b10ba48b25ae0e8a87867684e5f025f550db58",
         "type": "github"
       },
       "original": {
@@ -214,15 +159,15 @@
         "hyprwire": "hyprwire",
         "nixpkgs": "nixpkgs",
         "pre-commit-hooks": "pre-commit-hooks",
-        "systems": "systems_2",
+        "systems": "systems",
         "xdph": "xdph"
       },
       "locked": {
-        "lastModified": 1795898120,
-        "narHash": "sha256-EqwUPHN5gfBrlAyCbSELKQ12t4yseQckBvLES5DnXT4=",
+        "lastModified": 1796084493,
+        "narHash": "sha256-+5swe52gEbpCKT9E5g5C9tcALbHB2uprjTQ95Jayjbc=",
         "owner": "hyprwm",
         "repo": "Hyprland",
-        "rev": "3e65cda7b0ac61ce5913f27aac25aa0850145a09",
+        "rev": "97f1d42160f70616720954d064ebc7f3ad817235",
         "type": "github"
       },
       "original": {
@@ -476,11 +421,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1795761588,
-        "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
+        "lastModified": 1795911899,
+        "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+        "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
         "type": "github"
       },
       "original": {
@@ -497,38 +442,22 @@
         ]
       },
       "locked": {
-        "lastModified": 1795931370,
-        "narHash": "sha256-qKNwlP4iYAYzKH9rWHbuvti01GbvuAMdXllt+2fFZdc=",
+        "lastModified": 1796090169,
+        "narHash": "sha256-9WOFvLueAISAn7YfacU0EXBPqn5vT3UOPLjrZyuSx74=",
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "rev": "4ac6ff8189fb8db4d23157a411176153412194c7",
+        "rev": "59732700ac17de2dcebe1144bf2926830c2ae836",
         "type": "github"
       },
       "original": {
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "type": "github"
-      }
-    },
-    "photocraft-src": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795933219,
-        "narHash": "sha256-RggRJM74JERBxpjSUGhPdWxi0YV1kllg0ZHWWC3JaY8=",
-        "owner": "storytold",
-        "repo": "photocraft",
-        "rev": "291f972216be757c492aa62207949fa54345d1bc",
-        "type": "github"
-      },
-      "original": {
-        "owner": "storytold",
-        "repo": "photocraft",
         "type": "github"
       }
     },
     "pia": {
       "inputs": {
-        "flake-utils": "flake-utils_2",
+        "flake-utils": "flake-utils",
         "nixpkgs": [
           "nixpkgs"
         ]
@@ -571,7 +500,6 @@
     },
     "root": {
       "inputs": {
-        "artcraft": "artcraft",
         "home-manager": "home-manager",
         "hyprland": "hyprland",
         "nixpkgs": "nixpkgs_2",
@@ -601,38 +529,7 @@
         "type": "github"
       }
     },
-    "soundcraft-src": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795935457,
-        "narHash": "sha256-B37KlWekM/jwxJFb6OWqb+iIIi37ANT//vjyQY5kFBM=",
-        "owner": "storytold",
-        "repo": "soundcraft",
-        "rev": "35dcf1d412b9d33ab8b79b57d24275281dd2265a",
-        "type": "github"
-      },
-      "original": {
-        "owner": "storytold",
-        "repo": "soundcraft",
-        "type": "github"
-      }
-    },
     "systems": {
-      "locked": {
-        "lastModified": 1791244623,
-        "narHash": "sha256-uuanbkFk8a313Zfrxdcz8Us/yQtaxNnKJtX8v0ZPpd8=",
-        "owner": "nix-systems",
-        "repo": "default",
-        "rev": "d36eeed142f88b5a636f2e3856a53c61654cf29b",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nix-systems",
-        "repo": "default",
-        "type": "github"
-      }
-    },
-    "systems_2": {
       "locked": {
         "lastModified": 1689347949,
         "narHash": "sha256-12tWmuL2zgBgZkdoB6qXZsgJEH9LR3oUgpaQq2RbI80=",
@@ -647,7 +544,7 @@
         "type": "github"
       }
     },
-    "systems_3": {
+    "systems_2": {
       "locked": {
         "lastModified": 1681028828,
         "narHash": "sha256-Vy1rq5AaRuLzOxct8nz4T6wlgyUR7zLU309k9mBC768=",
