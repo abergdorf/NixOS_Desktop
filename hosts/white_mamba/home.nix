@@ -91,7 +91,7 @@
     lilypond
     frescobaldi
 
-    floorp-bin
+    # floorp-bin
 
     #video plugins
     mpv

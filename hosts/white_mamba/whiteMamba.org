@@ -512,7 +512,7 @@ Putting stuff in userspace
     lilypond
     frescobaldi
 
-    floorp-bin
+    # floorp-bin
 
     #video plugins
     mpv
@@ -1008,6 +1008,7 @@ spawn-at-startup "noctalia"
 spawn-at-startup "element"
 spawn-at-startup "vesktop"
 spawn-at-startup "steam"
+spawn-at-startup "zen-beta"
 spawn-sh-at-startup "dbus-update-activation-environment --systemd --all"
 
 
@@ -1118,7 +1119,7 @@ binds {
     // Suggested binds for running programs: terminal, app launcher, screen locker.
     Mod+T hotkey-overlay-title="Open a Terminal: ghostty" { spawn "ghostty"; }
     Mod+D hotkey-overlay-title="Run an Application: fuzzel" { spawn "fuzzel"; }
-    Mod+B hotkey-overlay-title="Open a browser: floorp" {spawn "floorp"; }
+    Mod+B hotkey-overlay-title="Open a browser: zen-browser" {spawn "zen-beta"; }
     Mod+E hotkey-overlay-title="Open an editor: emacs" {spawn "emacs"; }
     Mod+F hotkey-overlay-title="Open a file manager: dolphin" {spawn "dolphin"; }
     Super+Alt+L hotkey-overlay-title="Lock the Screen: swaylock" { spawn "swaylock"; }
