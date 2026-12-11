@@ -30,6 +30,7 @@
     openssl
     clippy
     libxkbcommon
+    xpdf
 
 
     #fonts and icons
