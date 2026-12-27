@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ config, pkgs, inputs, ... }:
 
 #org-mode tangled haha
 {
@@ -111,6 +111,10 @@ hardware.amdgpu.overdrive.enable = true;
 
   users.users.rslsync.extraGroups = [ "users"];
 
+  #appimage setup
+  programs.appimage.enable = true;
+  programs.appimage.binfmt = true;
+
   fonts.packages = with pkgs; [
     noto-fonts
     noto-fonts-cjk-sans
@@ -157,6 +161,8 @@ hardware.amdgpu.overdrive.enable = true;
     lm_sensors
     corectrl
     linuxPackages.it87
+
+   inputs.zen-browser.packages."${pkgs.stdenv.hostPlatform.system}".default # beta
 
 
   ];
